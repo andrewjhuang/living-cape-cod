@@ -1,6 +1,8 @@
 {
   "osm": "https://download.geofabrik.de/north-america/us/massachusetts/massachusetts-latest.osm.pbf",
   "gtfs": [
-    "https://data.trilliumtransit.com/gtfs/capecod-ma-us/capecod-ma-us.zip"
+    "https://data.trilliumtransit.com/gtfs/capecod-ma-us/capecod-ma-us.zip",
+    "https://data.trilliumtransit.com/gtfs/marthasvineyard-ma-us/marthasvineyard-ma-us.zip",
+    "https://data.trilliumtransit.com/gtfs/nantucket-ma-us/nantucket-ma-us.zip"
   ]
 }
