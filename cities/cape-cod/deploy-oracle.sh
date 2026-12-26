@@ -12,6 +12,7 @@ H=ubuntu@$IP; D=/opt/living-cape-cod; P=8788
 [ -s "release/$CITY_FILE" ] || { echo "release/$CITY_FILE is missing: pack the tiles first"; exit 1; }
 ssh "$H" 'docker network inspect living-web >/dev/null 2>&1 && [ -d /opt/living-sites ] && cd /opt/living-bay-area && docker compose ps -q caddy | grep -q .' \
   || { echo "the Bay Area's shared Caddy is not running on $IP: deploy the Bay Area there first"; exit 1; }
+ssh "$H" "[ -d $D ] || { sudo mkdir -p $D && sudo chown \$(id -u):\$(id -g) $D; }"
 
 # The server's settings. push.sh copies .env from here, so the local one is set aside and put back afterward.
 [ ! -f .env ] || cp .env .env.local-backup
