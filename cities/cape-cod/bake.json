@@ -1,0 +1,6 @@
+{
+  "osm": "https://download.geofabrik.de/north-america/us/massachusetts/massachusetts-latest.osm.pbf",
+  "gtfs": [
+    "https://data.trilliumtransit.com/gtfs/capecod-ma-us/capecod-ma-us.zip"
+  ]
+}

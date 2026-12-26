@@ -1,0 +1,210 @@
+{
+  "v": 1,
+  "id": "cape-cod",
+  "name": "Cape Cod",
+  "title": "Living Cape Cod",
+  "region": "Cape Cod and the Islands",
+  "description": "A miniature Cape Cod, Martha's Vineyard and Nantucket, from Woods Hole to Provincetown, that runs on open data.",
+  "tz": "America/New_York",
+  "center": {
+    "lat": 41.6525,
+    "lon": -70.2835
+  },
+  "bounds": {
+    "south": 41.23,
+    "west": -70.85,
+    "north": 42.09,
+    "east": -69.92
+  },
+  "air": {
+    "lat": 41.67,
+    "lon": -70.28,
+    "nm": 40
+  },
+  "airport": {
+    "icao": "KHYA",
+    "iata": "HYA",
+    "name": "Cape Cod Gateway",
+    "lat": 41.6693,
+    "lon": -70.2804,
+    "groundM": 16,
+    "geoidM": 0,
+    "runways": [
+      [
+        "06",
+        41.66460037231445,
+        -70.28279876708984,
+        "24",
+        41.674198150634766,
+        -70.2676010131836
+      ],
+      [
+        "15",
+        41.67480087,
+        -70.29190063,
+        "33",
+        41.66379929,
+        -70.27950287
+      ]
+    ]
+  },
+  "view": {
+    "open": {
+      "x": 330,
+      "z": 1390,
+      "dist": 6000,
+      "az": 20,
+      "tilt": 32
+    },
+    "openPhone": {
+      "x": 330,
+      "z": 1390,
+      "dist": 7800,
+      "az": 20,
+      "tilt": 32
+    }
+  },
+  "places": [
+    [
+      "Hyannis Harbor",
+      {
+        "x": 330,
+        "z": 1780,
+        "dist": 4500,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Provincetown",
+      {
+        "x": 8120,
+        "z": -44350,
+        "dist": 5000,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Chatham",
+      {
+        "x": 26950,
+        "z": -3050,
+        "dist": 5000,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Cape Cod National Seashore",
+      {
+        "x": 27530,
+        "z": -23010,
+        "dist": 7000,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Sagamore Bridge",
+      {
+        "x": -21550,
+        "z": -13780,
+        "dist": 3500,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Woods Hole",
+      {
+        "x": -32450,
+        "z": 13990,
+        "dist": 4000,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Oak Bluffs and Edgartown",
+      {
+        "x": -21370,
+        "z": 25600,
+        "dist": 9000,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Aquinnah Cliffs",
+      {
+        "x": -45940,
+        "z": 33760,
+        "dist": 4000,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Nantucket Town",
+      {
+        "x": 15330,
+        "z": 40980,
+        "dist": 5000,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Cape and Islands",
+      {
+        "x": -6000,
+        "z": 6000,
+        "dist": 260000,
+        "az": 0,
+        "tilt": 75
+      }
+    ]
+  ],
+  "text": {
+    "standing": "An independent experiment. Not affiliated with or endorsed by any data provider. Not for navigation, safety or travel decisions."
+  },
+  "labels": {
+    "water": [
+      [
+        "Cape Cod Bay",
+        -1370,
+        -25270,
+        50
+      ],
+      [
+        "Nantucket Sound",
+        2790,
+        19160,
+        50
+      ],
+      [
+        "Vineyard Sound",
+        -38860,
+        25820,
+        35
+      ],
+      [
+        "Buzzards Bay",
+        -43020,
+        5830,
+        35
+      ],
+      [
+        "Atlantic Ocean",
+        -9700,
+        40260,
+        60
+      ]
+    ]
+  },
+  "by": {
+    "name": "Andrew Huang",
+    "url": "https://github.com/andrewjhuang"
+  }
+}
