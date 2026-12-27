@@ -1,5 +1,5 @@
 #!/bin/sh
-# Put Living Cape Cod beside Living Bay Area on the Bay Area's Oracle server, under its own DuckDNS name.
+# Put Living Cape Cod and the Islands beside Living Bay Area on the Bay Area's Oracle server, under its own DuckDNS name.
 #   sh cities/cape-cod/deploy-oracle.sh SERVER_IP NAME.duckdns.org
 # The Bay Area must be deployed there first: its Caddy holds ports 80 and 443 and serves this city too
 # (deploy/compose.shared.yaml). Before the first run, point the DuckDNS name at SERVER_IP. Later updates: commit, run again.
